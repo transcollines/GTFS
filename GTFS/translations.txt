@@ -1,6 +1,5 @@
 table_name,field_name,language,translation,record_id,record_sub_id,field_value
-agency,agency_url,en,https://transcollines.ca/en/,,,https://transcollines.ca/
-agency,agency_fare_url,en,https://transcollines.ca/en/getting-around/public-transportation/#4,,,https://transcollines.ca/me-deplacer/transport-en-commun/#3
+areas,area_name,en,City of Gatineau,,,Ville de Gatineau
 stops,stop_name,en,NCC Visitor Centre,,,Accueil CCN (Centre des visiteurs)
 stops,tts_stop_name,en,N C C Visitor's Centre,,,Accueil C C N
 stops,tts_stop_name,en,Gamelin and Saint-Joseph,,,Gamelin et Saint-Joseph
